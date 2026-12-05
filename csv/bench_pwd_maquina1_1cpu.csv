@@ -1,0 +1,5 @@
+machine,threads,size,time_seq_s,time_par_s,speedup
+maquina1_1cpu,1,4,1.932814,1.889898,1.0227
+maquina1_1cpu,2,4,1.932814,1.908901,1.0125
+maquina1_1cpu,4,4,1.932814,1.925572,1.0038
+maquina1_1cpu,8,4,1.932814,1.907578,1.0132
